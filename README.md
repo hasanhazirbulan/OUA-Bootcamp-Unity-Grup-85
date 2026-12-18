@@ -4,6 +4,17 @@ Unity 85
 
 # Ürün İle İlgili Bilgiler
 
+## Project retrospective
+
+**Problem.** A team needed to coordinate a playable space game in a bootcamp.
+
+**Engineering decision & trade-off.** Sprint-based work scoped movement, collectibles and hazards; Hasan's documented role was Scrum Master.
+
+**What changed / evidence.** README records sprint goals and team roles; individual code ownership and player retention not established.
+
+**What I would do differently today.** Define playable sprint acceptance tests and run small playtests before expanding scope.
+
+
 ## Takım Elemanları
 
 - Fatma Zehra Yar: Product Owner
